@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-10T10:49:24.809095Z",
+  "updated": "2026-12-11T11:46:42.295395Z",
   "items": [
+    {
+      "title": "데이터센터 공사가 멈췄다. (feat 엔비디아, 앤트로픽, 엔스케일)",
+      "link": "https://blog.naver.com/ranto28/224511886788?fromRss=true&trackingCode=rss",
+      "pubDate": "Fri, 11 Dec 2026 07:24:58 +0900",
+      "description": "이렇게 빨리 A/S글을 올릴지 몰랐네요. 엔비디아 10-Q 보고서의 숨겨진 내용 : 네이버 블로그 45~한줄코멘트에 언급된 내용이 구체적으로 확인되는게 있어서 A/S합니다. 기억나시면, 아래 45~한줄코멘트는 스킵하"
+    },
+    {
+      "title": "엔비디아 10-Q 보고서의 숨겨진 내용",
+      "link": "https://blog.naver.com/ranto28/224511321393?fromRss=true&trackingCode=rss",
+      "pubDate": "Fri, 11 Dec 2026 00:10:00 +0900",
+      "description": "엔비디아가 제출을 연기했던 3분기 보고서를 공개했습니다. 언론에서는 젠슨 황과 관련된 내용이 부각되고 있는데, 다른 눈여겨볼 내용들이 있어서 정리해 봅니다. 1. 2026년 12월 9일, 엔비디아는 미국 증권거래위원"
+    },
     {
       "title": "연준과 워시의 매파본능이 나왔다 (feat 점도표와 중립금리)",
       "link": "https://blog.naver.com/ranto28/224510675510?fromRss=true&trackingCode=rss",
@@ -18,18 +30,6 @@
       "link": "https://blog.naver.com/ranto28/224509383397?fromRss=true&trackingCode=rss",
       "pubDate": "Wed, 09 Dec 2026 07:20:00 +0900",
       "description": "오늘 새벽에 390억달러 규모의 미국국채 10년물 입찰이 있었는데, 흥미있는 변화가 있었습니다. 결과를 간단하게 정리해 봅니다. 1. 국채 입찰은 공모주 청약과 비슷함. 2. 오늘 새벽 미국 정부가 390억 달러어치"
-    },
-    {
-      "title": "한국인이 약 사러 일본까지 가는 이유?(feat 마운자로 가격의 실체)",
-      "link": "https://blog.naver.com/ranto28/224508676091?fromRss=true&trackingCode=rss",
-      "pubDate": "Wed, 09 Dec 2026 00:10:00 +0900",
-      "description": "로이터에 재미있는 기사가 하나 나와서 정리해 봅니다. . 1. 2026년 12월 1일, 일본우편(Japan Post)이 대마도 우체국에서 찾아가는 냉장 택배의 신규 접수를 중단함. 2. 일본의 대형 택배회사인 야마토"
-    },
-    {
-      "title": "테슬라와 스페이스X의 합병에 어떤 문제가?",
-      "link": "https://blog.naver.com/ranto28/224507926110?fromRss=true&trackingCode=rss",
-      "pubDate": "Tue, 08 Dec 2026 07:20:00 +0900",
-      "description": "합병관련 내용을 정리해 봅니다. 1. 2026년 12월 7일, 테슬라와 스페이스X는 \"합병 협상을 종료한다\"는 공시를 함. 2. \"양사가 기업가치 및 기타 조건에 합의하지 못해 합병 협상을 종료한다\"는 것이 공식적인"
     }
   ]
 }
