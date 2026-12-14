@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-13T09:46:07.664866Z",
+  "updated": "2026-12-14T10:13:42.447238Z",
   "items": [
+    {
+      "title": "[2026 마이 블로그 리포트] 데이터로 엮어보는 내 블로그 책",
+      "link": "https://blog.naver.com/ranto28/224515896745?fromRss=true&trackingCode=rss",
+      "pubDate": "Mon, 14 Dec 2026 17:45:06 +0900",
+      "description": "네이버의 2026년 주목받는 블로그에 소개가 되었다. 이웃인 과천댁님도 들어있어 반갑다. 네이버가 알아서 만든 책표지는 다음과 같다. 네이버가 제목을 짓는 실력은 많이 없어 보인다. 1년간 네이버가 알아서 기록한 기"
+    },
+    {
+      "title": "피클 이야기",
+      "link": "https://blog.naver.com/ranto28/224515194749?fromRss=true&trackingCode=rss",
+      "pubDate": "Mon, 14 Dec 2026 11:00:00 +0900",
+      "description": "2026년 6월 CNN은 피클이 '올해의 주인공(main character)'이 됐다고 보도했다. 미국에서 피클 열풍이 불고있다는 내용이다. 그 피클 아니다. 피클 맛 감자칩,팝콘등은 기본이고 맥도날드의 피클 셰이커"
+    },
+    {
+      "title": "이번주 국장에 체크해야 할 한가지가 있다면?",
+      "link": "https://blog.naver.com/ranto28/224514578748?fromRss=true&trackingCode=rss",
+      "pubDate": "Mon, 14 Dec 2026 00:10:00 +0900",
+      "description": "이번주에 봐야할 한가지가 있다면, 마이크론 실적발표 일것 같아서 관전포인트를 정리해 봅니다. 1. 메모리 가격 정점론이 나오고 있음. 2. 먼저 이상신호가 나온 곳은 D램이 아니라 낸드임. 3. 메모리 반도체는 크게"
+    },
     {
       "title": "제주도 귤 이야기 (feat 천혜향, 만다린, 황금향, 레드향, 조생)",
       "link": "https://blog.naver.com/ranto28/224514164257?fromRss=true&trackingCode=rss",
@@ -12,24 +30,6 @@
       "link": "https://blog.naver.com/ranto28/224513594931?fromRss=true&trackingCode=rss",
       "pubDate": "Sun, 13 Dec 2026 00:10:00 +0900",
       "description": "2027년 1월 1일부터 전세대출관련 변화가 있고, 전월세 시장에 퍼팩트스톰이 올것 같아서 정리해 봅니다. 1. 2027년 1월 1일부터 1주택자에 대한 전세대출 보증비율이 10%p씩 낮아짐. 2. 수도권 또는 규제"
-    },
-    {
-      "title": "네타냐후의 역전과 아이젠코트 재역전, 흥미로운 이스라엘 총리선출",
-      "link": "https://blog.naver.com/ranto28/224513205608?fromRss=true&trackingCode=rss",
-      "pubDate": "Sat, 12 Dec 2026 08:11:50 +0900",
-      "description": "이스라엘 정권이 바뀌었습니다. 생각보다 흥미있었던 총리선출 과정과 아이젠코트가 어떤 인물인지, 중동에 어떤 변화가 생길지 등을 정리해 봅니다. 1. 2026년 12월 10일(현지시간), 이스라엘 의회에서 새로운 정부"
-    },
-    {
-      "title": "겨울 굴과 노로바이러스, 그리고 남포동 포장마차",
-      "link": "https://blog.naver.com/ranto28/224512395482?fromRss=true&trackingCode=rss",
-      "pubDate": "Sat, 12 Dec 2026 00:10:00 +0900",
-      "description": "불금이라 가벼운 내용입니다. 1. 1929년 미국, 겨울철이면 반복적으로 발생하는 특이한 질병이 등장함. 2. 멀쩡하던 사람이 갑자기 구토와 설사를 하기 시작하는데, 며칠이 지나면 자연스럽게 회복되는 질병이었음. 3"
-    },
-    {
-      "title": "데이터센터 공사가 멈췄다. (feat 엔비디아, 앤트로픽, 엔스케일)",
-      "link": "https://blog.naver.com/ranto28/224511886788?fromRss=true&trackingCode=rss",
-      "pubDate": "Fri, 11 Dec 2026 07:24:58 +0900",
-      "description": "이렇게 빨리 A/S글을 올릴지 몰랐네요. 엔비디아 10-Q 보고서의 숨겨진 내용 : 네이버 블로그 45~한줄코멘트에 언급된 내용이 구체적으로 확인되는게 있어서 A/S합니다. 기억나시면, 아래 45~한줄코멘트는 스킵하"
     }
   ]
 }
