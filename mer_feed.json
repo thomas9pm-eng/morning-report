@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-16T09:57:34.926471Z",
+  "updated": "2026-12-17T02:49:33.946516Z",
   "items": [
+    {
+      "title": "생산자물가(PPI)도 한번 뜯어보자",
+      "link": "https://blog.naver.com/ranto28/224519716372?fromRss=true&trackingCode=rss",
+      "pubDate": "Thu, 17 Dec 2026 07:20:00 +0900",
+      "description": "PPI에 체크할 포인트가 보여서, 간략하게 정리해 봅니다. 1. 밀가루 공장에서 밀가루를 만들어 제빵업체에 공급한다고 가정해 봄. 2. 제빵업체는 밀가루에 설탕과 버터 등을 섞어서 빵을 만든 뒤 마트에 납품함. 3."
+    },
+    {
+      "title": "한국에 장단기 금리역전이 일어났다. 뭐가 문제?",
+      "link": "https://blog.naver.com/ranto28/224518970200?fromRss=true&trackingCode=rss",
+      "pubDate": "Thu, 17 Dec 2026 00:10:00 +0900",
+      "description": "한국과 미국이 기준금리를 올리고 있는데, 은행주들이 오히려 폭락하고 있습니다. 금리가 올라가면 돈을 더 잘 벌어야 할 은행에 무슨 일이 생기고 있는지, 장단기 금리 역전의 역사와 함께 정리해 봅니다. 1. 친구가 돈"
+    },
     {
       "title": "일본이 미국 핵무기 반입을 허용하려는 비밀",
       "link": "https://blog.naver.com/ranto28/224518402497?fromRss=true&trackingCode=rss",
@@ -18,18 +30,6 @@
       "link": "https://blog.naver.com/ranto28/224516417282?fromRss=true&trackingCode=rss",
       "pubDate": "Tue, 15 Dec 2026 07:30:00 +0900",
       "description": "피클 이야기 : 네이버 블로그 피클 이야기 중간에 식당 하나를 다음과 같이 언급했습니다. 한국에서 서양 음식 옆에 새콤한 절임을 붙이는 습관은 1960년대부터 퍼진 경양식집에서 시작되었다. 얇게 편 돈가스에 수프와 "
-    },
-    {
-      "title": "연준이 다시 돈을 푸는 이유가 뭘까? (feat 유동성, RMP)",
-      "link": "https://blog.naver.com/ranto28/224515834052?fromRss=true&trackingCode=rss",
-      "pubDate": "Tue, 15 Dec 2026 00:10:00 +0900",
-      "description": "한국시간으로 12월 12일, 연준이 \"돈을 다시 풀겠다\"는 발표를 했습니다. 금리를 올리면서 돈을 푸는 양발운전을 하는 이유가 뭔지, 시장에는 어떤 영향을 줄지 정리해 봅니다. 1. 2019년 9월 17일, 미국 금"
-    },
-    {
-      "title": "[2026 마이 블로그 리포트] 데이터로 엮어보는 내 블로그 책",
-      "link": "https://blog.naver.com/ranto28/224515896745?fromRss=true&trackingCode=rss",
-      "pubDate": "Mon, 14 Dec 2026 17:45:06 +0900",
-      "description": "네이버의 2026년 주목받는 블로그에 소개가 되었다. 이웃인 과천댁님도 들어있어 반갑다. 네이버가 알아서 만든 책표지는 다음과 같다. 네이버가 제목을 짓는 실력은 많이 없어 보인다. 1년간 네이버가 알아서 기록한 기"
     }
   ]
 }
